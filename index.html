@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Vibe | Premium Graphic Design Services</title>
+    <meta name="description" content="Pixel Vibe offers top-tier graphic design services including logos, banners, brochures, and more. Elevate your brand with our creative solutions.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            purple: '#8B5CF6',
+                            pink: '#EC4899',
+                            dark: '#0F172A',
+                            light: '#F8FAFC'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-white overflow-x-hidden selection:bg-brand-pink selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-brand-dark/80 border-b border-white/10" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 cursor-pointer">
+                    <a href="index.html" class="text-3xl font-extrabold tracking-tighter hover:scale-105 transition-transform">
+                        <span class="text-white">PIXEL</span><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-pink">VIBE</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link active px-3 py-2 rounded-md text-sm font-medium hover:text-brand-pink transition-colors">Home</a>
+                        <a href="services.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-pink transition-colors">Services</a>
+                        <a href="portfolio.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-pink transition-colors">Portfolio</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 rounded-md text-sm font-medium hover:text-brand-pink transition-colors">Contact</a>
+                        <a href="contact.html" class="bg-gradient-to-r from-brand-purple to-brand-pink text-white px-5 py-2 rounded-full font-bold hover:shadow-[0_0_20px_rgba(236,72,153,0.5)] transition-all transform hover:-translate-y-1">Get Started</a>
+                    </div>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-brand-dark/95 backdrop-blur-xl border-b border-white/10 absolute w-full" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-white/10">Home</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Services</a>
+                <a href="portfolio.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Portfolio</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-brand-purple rounded-full opacity-20 blur-[100px] animate-pulse-slow"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-brand-pink rounded-full opacity-20 blur-[100px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 animate-fade-in-up">
+                Bring Your <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-pink">Visiual Ideas</span> to Life
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-400 mb-10 animate-fade-in-up" style="animation-delay: 0.2s;">
+                We craft stunning visuals that captivate your audience. From logos to comprehensive branding, Pixel Vibe is your creative partner.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up" style="animation-delay: 0.4s;">
+                <a href="portfolio.html" class="px-8 py-4 border border-white/20 rounded-full font-bold hover:bg-white/5 transition-colors">
+                    View Our Work
+                </a>
+                <a href="contact.html" class="px-8 py-4 bg-gradient-to-r from-brand-purple to-brand-pink rounded-full font-bold shadow-[0_0_20px_rgba(139,92,246,0.3)] hover:shadow-[0_0_30px_rgba(236,72,153,0.5)] transition-all transform hover:-translate-y-1">
+                    Start a Project
+                </a>
+            </div>
+            
+            <!-- Hero Image/Graphic -->
+            <div class="mt-16 relative mx-auto w-full max-w-4xl animate-float">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-4">
+                     <!-- This will be a placeholder or a collage of their work -->
+                     <img src="https://images.unsplash.com/photo-1626785774573-4b7993125651?auto=format&fit=crop&q=80&w=1200" alt="Creative Design Workflow" class="rounded-xl w-full h-auto object-cover opacity-80 hover:opacity-100 transition-opacity duration-500">
+                     <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="py-24 bg-black/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Our <span class="text-brand-pink">Services</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">We offer a wide range of creative solutions tailored to your brand's needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-purple/50 transition-all duration-300 hover:-translate-y-2 hover:bg-white/10">
+                    <div class="w-14 h-14 bg-gradient-to-br from-brand-purple to-brand-pink rounded-xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-pen-nib text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Logo Design</h3>
+                    <p class="text-gray-400">Crafting unique and memorable identities that define your brand's essence.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-purple/50 transition-all duration-300 hover:-translate-y-2 hover:bg-white/10">
+                    <div class="w-14 h-14 bg-gradient-to-br from-brand-purple to-brand-pink rounded-xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-bullhorn text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Social Media Graphics</h3>
+                    <p class="text-gray-400">Engaging posts, banners, and ads including Facebook & Instagram creatives.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-purple/50 transition-all duration-300 hover:-translate-y-2 hover:bg-white/10">
+                    <div class="w-14 h-14 bg-gradient-to-br from-brand-purple to-brand-pink rounded-xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">
+                        <i class="fas fa-print text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Print Media</h3>
+                    <p class="text-gray-400">Professional brochures, flyers, business cards, and packaging designs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Work Preview -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-2">Selected <span class="text-brand-purple">Works</span></h2>
+                    <p class="text-gray-400">A glimpse into our creative journey.</p>
+                </div>
+                <a href="portfolio.html" class="hidden md:flex items-center gap-2 text-brand-pink font-semibold hover:gap-4 transition-all">
+                    View All Projects <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Generated placeholders will be used here. For now, simple divs -->
+                <div class="group relative rounded-2xl overflow-hidden aspect-video border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1572044162444-ad6021102907?auto=format&fit=crop&q=80&w=800" alt="Work Sample 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+                        <div>
+                            <h4 class="text-xl font-bold text-white mb-1">Brand Identity</h4>
+                            <p class="text-gray-300 text-sm">Logo & Stationary</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-2xl overflow-hidden aspect-video border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&q=80&w=800" alt="Work Sample 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+                        <div>
+                            <h4 class="text-xl font-bold text-white mb-1">Marketing Flyer</h4>
+                            <p class="text-gray-300 text-sm">Print Design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="portfolio.html" class="inline-flex items-center gap-2 text-brand-pink font-semibold">
+                    View All Projects <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="text-2xl font-extrabold tracking-tighter mb-4 inline-block">
+                        <span class="text-white">PIXEL</span><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-pink">VIBE</span>
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Elevating brands through exceptional graphic design. We turn your ideas into visual reality.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-purple transition-colors">Logo Design</a></li>
+                        <li><a href="#" class="hover:text-brand-purple transition-colors">Brand Identity</a></li>
+                        <li><a href="#" class="hover:text-brand-purple transition-colors">Social Media</a></li>
+                        <li><a href="#" class="hover:text-brand-purple transition-colors">Print Design</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-purple transition-colors">Home</a></li>
+                        <li><a href="portfolio.html" class="hover:text-brand-purple transition-colors">Portfolio</a></li>
+                        <li><a href="about.html" class="hover:text-brand-purple transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-purple transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-green-500 text-lg"></i>
+                            <span>078 326 5952</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-tiktok text-pink-500 text-lg"></i>
+                            <span>Pixel Vibe</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-facebook text-blue-500 text-lg"></i>
+                            <span>Pixel Vibe</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-600 text-sm">&copy; 2026 Pixel Vibe. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-brand-purple hover:text-white transition-all">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-brand-pink hover:text-white transition-all">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-green-500 hover:text-white transition-all">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
